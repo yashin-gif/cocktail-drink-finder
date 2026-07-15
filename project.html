@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cocktail Drink Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="text-center text-primary">
+            🍹 Cocktail Drink Finder
+        </h1>
+        <p class ="text-center">
+            Search your favorite drinks and create your own group.
+        </p>
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-8 d-flex">
+                <input 
+                id="search-input"
+                class="form-control me-2"
+                placeholder="Search Drink">
+                <button 
+                onclick="searchDrink()"
+                class="btn btn-primary">
+                    Search
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <div id="drink-container" class="row g-4"></div>
+                <h3 id="not-found" class="text-center text-danger mt-4"></h3>
+            </div>
+            <div class="col-lg-4">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h3 class="text-center">
+                            Add To Drinks
+                        </h3>
+                        <hr>
+                        <h5>
+                            Total Drink:
+                            <span id="count">0</span>
+                        </h5>
+                        <hr>
+                        <ol 
+                        id="cart-list"
+                        class="list-group list-group-numbered">
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="detailsModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 id="modalTitle" class="modal-title">
+                        Drink Details
+                    </h5>
+                    <button 
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                    </button>
+                </div>
+                <div id="modalBody" class="modal-body">
+               </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="project.js"></script>
+</body>
+</html>

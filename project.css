@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+body{
+
+    background:whait;
+
+}
+.card{
+
+    border:none;
+    border-radius:10px;
+    transition:.2s;
+
+}
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+.drink-img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px 10px 0 0;
+
+}
+.btn{
+
+    margin:5px;
+    border-radius:8px;
+
+}
+#group-list li{
+
+    margin-bottom:10px;
+    border-radius:8px;
+
+}
+.modal-img{
+    width:100%;
+    border-radius:10px;
+
+}
+#not-found{
+
+    font-weight:bold;
+
+}
